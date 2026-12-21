@@ -1,4 +1,3 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
@@ -18,9 +17,9 @@
             <key>metadata</key>
             <dict>
                 <key>bundle-identifier</key>
-                <string>com.example.wcduoglass</string>
+                <string>com.severance.mobile.yuhsGW</string>
                 <key>bundle-version</key>
-                <string>2.1</string>
+                <string>21</string>
                 <key>kind</key>
                 <string>software</string>
                 <key>title</key>
@@ -30,3 +29,4 @@
     </array>
 </dict>
 </plist>
+
